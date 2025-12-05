@@ -9,19 +9,19 @@ scrape_configs:
   - job_name: 'api-gateway-prod'
     metrics_path: '/metrics' 
     static_configs:
-      - targets: ['https://api-gateway-ipod.onrender.com'] 
+      - targets: ['api-gateway-ipod.onrender.com'] 
 
   - job_name: 'auth-service-prod'
     metrics_path: '/metrics'
     static_configs:
-      - targets: ['https://auth-service-33rs.onrender.com'] 
+      - targets: ['auth-service-33rs.onrender.com'] 
   
   - job_name: 'books-service-prod'
     metrics_path: '/metrics'
     static_configs:
-      - targets: ['https://book-service-fn3d.onrender.com']
+      - targets: ['book-service-fn3d.onrender.com']
 
   - job_name: 'order-service-prod'
     metrics_path: '/metrics'
     static_configs:
-      - targets: ['https://order-service-6kn2.onrender.com']    
+      - targets: ['order-service-6kn2.onrender.com']    
